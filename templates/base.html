@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>{% block titulo %}Meu Site{% endblock %}</title>
+
+    <!-- Arquivo CSS opcional -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+    <!-- Cabeçalho -->
+    <header>
+        <h1>Canvs</h1>
+
+        <nav>
+            <a href="{{ url_for('index') }}">Início</a>
+            <a href="{{ url_for('pagina2') }}">Página 2</a>
+            <a href="{{ url_for('pagina3') }}">Página 3</a>
+        </nav>
+        <hr>
+    </header>
+
+    <!-- Conteúdo de cada página -->
+    <main>
+        {% block conteudo %}{% endblock %}
+    </main>
+
+    <hr>
+    <!-- Rodapé -->
+    <footer>
+        <p>&copy; 2025 - Meu Projeto you</p>
+    </footer>
+</body>
+</html>

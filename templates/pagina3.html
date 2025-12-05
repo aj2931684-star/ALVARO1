@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+
+{% block titulo %}Página 3{% endblock %}
+
+{% block conteudo %}
+<h2>Vídeo na Página 3</h2>
+
+<video width="600" controls>
+    <source src="{{ url_for('static', filename='video/video.mp4') }}" type="video/mp4">
+    Seu navegador não suporta vídeos.
+</video>https://www.youtube.com/watch?v=k8l7P7dEvTA
+<h2>Conteúdo da Página 3</h2>
+<p>Mais informações aqui...</p>
+{% endblock %}

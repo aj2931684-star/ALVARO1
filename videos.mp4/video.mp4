@@ -1,0 +1,15 @@
+<video autoplay loop muted playsinline id="bgvideo">
+    <source src="{{ url_for('static', filename='video/video.mp4') }}" type="video/mp4">
+</video>https://www.youtube.com/watch?v=k8l7P7dEvTA
+
+<style>
+#bgvideo {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1;
+}
+</style>

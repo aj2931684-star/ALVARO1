@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+
+{% block titulo %}Página 2{% endblock %}
+
+{% block conteudo %}
+<h2>Conteúdo da Página 2</h2>
+
+<img src="{{ url_for('static', filename='img/minha_imagem.png') }}" 
+     alt="https://i.ytimg.com/vi/-uKbF4mvVz8/maxresdefault.jpg"
+     width="300">
+
+<h2>Conteúdo da Página 2</h2>
+<p>Alguma informação aqui...</p>
+{% endblock %}
